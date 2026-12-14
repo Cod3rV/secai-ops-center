@@ -2,7 +2,7 @@
 
 Study app for CompTIA SecAI+ (CY0-001). One self-contained HTML file: no installs, no accounts, no outside requests.
 
-**Live:** https://cod3rv.github.io/secai-ops-center/
+**Live:** [https://cod3rv.github.io/secai-ops-center/](https://cod3rv.github.io/secai-ops-lab/#mission)
 
 ![Daily Mission in the Dusk sky](screenshots/mission-dusk.jpg)
 
